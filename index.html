@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My Notion Embed</title>
+    <style>
+      body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; padding: 24px; }
+      .card { max-width: 720px; margin: 0 auto; padding: 16px; border: 1px solid #ddd; border-radius: 12px; }
+      h1 { margin: 0 0 8px; font-size: 22px; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Notionに埋め込みテスト</h1>
+      <p id="msg">読み込み中...</p>
+      <button onclick="document.getElementById('msg').textContent='ボタンが押されました'">
+        押してみて
+      </button>
+    </div>
+
+    <script>
+      document.getElementById("msg").textContent =
+        "表示できました（" + new Date().toLocaleString() + "）";
+    </script>
+  </body>
+</html>
